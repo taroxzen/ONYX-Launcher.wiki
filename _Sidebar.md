@@ -24,5 +24,5 @@
 
 ### 🔗 Bağlantılar / Links
 * [GitHub Deposu](https://github.com/taroxzen/ONYX-Launcher)
-* [İndir / Releases (v1.1.0)](https://github.com/taroxzen/ONYX-Launcher/releases)
+* [İndir / Releases (v1.2.0)](https://github.com/taroxzen/ONYX-Launcher/releases)
 * [Hata Bildir / Issues](https://github.com/taroxzen/ONYX-Launcher/issues)
